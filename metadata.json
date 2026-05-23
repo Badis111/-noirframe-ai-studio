@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Noir Frame",
+  "description": "Noir Frame - High-end premium 3D configurator and curated luxury display for cinematic, gold and obsidian frames.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
